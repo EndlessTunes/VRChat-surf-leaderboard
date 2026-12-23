@@ -1,0 +1,5 @@
+# E-Town tippers: one VRChat name per line, exactly as in game.
+# Lines starting with # are skipped. New names show up in the world within about 15 minutes.
+slothet
+MotatheOUTLAW
+Ushiyo
